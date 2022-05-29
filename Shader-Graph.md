@@ -4,5 +4,4 @@ Shader Graphについてはこちら
 
 ```python
 print('Hello world!')
-```　
 
