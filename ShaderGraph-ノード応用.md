@@ -4,3 +4,6 @@
 #### 放射状グラデーション
 ![無題](https://user-images.githubusercontent.com/91744435/170886379-bbacc4c7-1ffa-49f6-ab43-f9975d336eb0.png)
  
+#### パターン
+![無題](https://user-images.githubusercontent.com/91744435/170887027-90528f0d-084f-404a-b74c-ac19c54e1a02.png)
+
