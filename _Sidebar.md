@@ -1,4 +1,4 @@
-<details>
+<details open>
 <summary>Unity</summary>
 
 * [[Shader Graph]]
