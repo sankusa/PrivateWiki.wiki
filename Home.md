@@ -1,1 +1,1 @@
-Welcome to the PrivateWiki wiki!
+wikiという名のカンペ
