@@ -3,7 +3,7 @@
 <details>
 <summary>Unity</summary>
 
-* `ShaderGraph`
+* ShaderGraph
 </details>
 
 <details>
