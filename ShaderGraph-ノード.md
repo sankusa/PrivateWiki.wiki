@@ -11,13 +11,13 @@
 ### Length
 距離。
 
-<img src="https://user-images.githubusercontent.com/91744435/170886341-0c3046d8-09d0-4420-ac4b-2229380717b1.png" width=60%>
+<img src="https://user-images.githubusercontent.com/91744435/170886341-0c3046d8-09d0-4420-ac4b-2229380717b1.png" width=50%>
 
 ## Derivative(導関数)
 ### DDXYノード
 微分。境界線が抽出できる。  
 
-<img src="https://user-images.githubusercontent.com/91744435/170885635-a9457e85-3c7f-4eaa-a742-39ab99674145.png" width=60%>
+<img src="https://user-images.githubusercontent.com/91744435/170885635-a9457e85-3c7f-4eaa-a742-39ab99674145.png" width=50%>
 
 ## Range
 ### Fraction
