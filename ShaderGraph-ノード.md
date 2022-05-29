@@ -31,3 +31,9 @@
 
 ![無題](https://user-images.githubusercontent.com/91744435/170886726-b3251307-0e46-496b-8983-0c6ac2028d71.png)
 
+# UV
+### Spherize
+球面変形
+
+![無題](https://user-images.githubusercontent.com/91744435/170888247-6f4c68bf-eb83-463d-bae2-f9501449930e.png)
+
