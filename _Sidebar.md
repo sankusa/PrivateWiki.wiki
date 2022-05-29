@@ -1,12 +1,12 @@
 * [[Home]]
 
-<details open>
+<details>
 <summary>Unity</summary>
 
 * [[Shader Graph]]
 
 </details>
-<details open>
+<details>
 <summary>MD</summary>
 
 * [[MD]]
