@@ -3,12 +3,7 @@
 <details>
 <summary>Unity</summary>
 
-<details>
-<summary>Unity</summary>
-
-* [[ShaderGraph]]
-</details>
-
+* 'ShaderGraph'
 </details>
 
 <details>
