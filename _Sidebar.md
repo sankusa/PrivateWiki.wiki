@@ -10,5 +10,5 @@
 <details>
 <summary>MD</summary>
 
-* [[MD]]
+* [[MD 参考資料]]
 </details>
