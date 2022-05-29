@@ -3,7 +3,7 @@
 <details>
 <summary>Unity</summary>
 
-* [[Shader Graph]]
+* [[ShaderGraph]]
 </details>
 <details>
 <summary>MD</summary>
