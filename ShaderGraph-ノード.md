@@ -23,7 +23,7 @@
 ### Fraction
 小数部分の抽出。
 
-![無題](https://user-images.githubusercontent.com/91744435/170886062-b38ab180-62d6-4108-ab5d-11a879b0b2d0.png)
+<img src="https://user-images.githubusercontent.com/91744435/170886062-b38ab180-62d6-4108-ab5d-11a879b0b2d0.png" width=60%>
 
 # Procedural(パターン)
 ### Checkboard
