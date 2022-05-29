@@ -6,4 +6,10 @@
 * [[Shader Graph]]
 
 </details>
-  * [[MD]]
+
+<details open>
+<summary>MD</summary>
+
+* [[MD]]
+
+</details>
