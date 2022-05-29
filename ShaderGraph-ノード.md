@@ -35,6 +35,8 @@
 ![無題](https://user-images.githubusercontent.com/91744435/170886726-b3251307-0e46-496b-8983-0c6ac2028d71.png)
 
 ## Shape
+## Ellipse
+![無題](https://user-images.githubusercontent.com/91744435/170890734-62a6bef9-58f9-419e-ba34-81958f5aad54.png)
 
 ### Polygon、Rounded Polygon
 ![無題](https://user-images.githubusercontent.com/91744435/170889257-5da07b43-12f1-4ab5-9245-b087ac023e78.png)
