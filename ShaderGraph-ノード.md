@@ -5,6 +5,7 @@
 ノイズとしても使える。
 
 ![無題](https://user-images.githubusercontent.com/91744435/170887558-7fb5f10e-8f19-4a90-b482-1f1f02547a89.png)
+<img src="[***画像のURL***](https://user-images.githubusercontent.com/91744435/170887558-7fb5f10e-8f19-4a90-b482-1f1f02547a89.png)" width=50%>
 
 # Math
 ## Advanced
