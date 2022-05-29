@@ -1,5 +1,3 @@
-* [[Home]]
-
 <details>
 <summary>Unity</summary>
 
