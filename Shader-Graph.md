@@ -1,9 +1,9 @@
 Shader Graphについてはこちら
 
 <details>
-<summary>すごく長い文章とかプログラムとか</summary>
+<summary>xxx</summary>
 
-```python
-print('Hello world!')
-
+aaaaaaaaaaaaaaaaaaaaa
+bbbbbbbbbbbbbbbbbbb
+ccccccccccccccccccccc
 </details>
