@@ -27,7 +27,7 @@
 
 # Procedural(パターン)
 ### Checkboard
-<img src="https://user-images.githubusercontent.com/91744435/170888352-ec63be88-6502-4ce3-b791-a9ef16fdc55a.png" width=60%>
+![無題](https://user-images.githubusercontent.com/91744435/170888352-ec63be88-6502-4ce3-b791-a9ef16fdc55a.png)
 
 ## Noise
 ### Voronoi(ボロノイ図)
