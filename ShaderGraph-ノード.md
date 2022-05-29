@@ -4,7 +4,7 @@
 ※ディザリングとは・・・ピクセルを歯抜けにすることで半透明っぽく見せる技法。等間隔でピクセルの描画をスキップして後ろが透けて見えるようにする。  
 ノイズとしても使える。  
 
-<img src="https://user-images.githubusercontent.com/91744435/170887558-7fb5f10e-8f19-4a90-b482-1f1f02547a89.png" width=75%>
+<img src="https://user-images.githubusercontent.com/91744435/170887558-7fb5f10e-8f19-4a90-b482-1f1f02547a89.png" width=60%>
 
 # Math
 ## Advanced
