@@ -13,3 +13,6 @@
 #### 電気エフェクト
 ![H11oi57EEaxcxpNTqKl91653888234-1653888432](https://user-images.githubusercontent.com/91744435/170922930-5ea9346d-6084-4ca9-8d36-0de3870a0a5f.gif)
 
+#### 円形スキャン
+![Videotogif](https://user-images.githubusercontent.com/91744435/170969799-0881c3da-37ac-4c2f-828c-21daa69eadb7.gif)
+
