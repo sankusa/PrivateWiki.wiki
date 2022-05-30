@@ -1,3 +1,6 @@
+#### リング
+![無題](https://user-images.githubusercontent.com/91744435/170956401-efad8258-d9cf-4818-abd4-78ac909ee7dd.png)
+
 #### マーブル模様
 ![無題](https://user-images.githubusercontent.com/91744435/170878561-c861b5b2-d5b4-486f-893f-032673bb9ae9.png)
 
