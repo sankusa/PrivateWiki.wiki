@@ -7,3 +7,6 @@
 #### パターン
 ![無題](https://user-images.githubusercontent.com/91744435/170887027-90528f0d-084f-404a-b74c-ac19c54e1a02.png)
 
+#### 電気エフェクト
+![H11oi57EEaxcxpNTqKl91653888234-1653888432](https://user-images.githubusercontent.com/91744435/170922930-5ea9346d-6084-4ca9-8d36-0de3870a0a5f.gif)
+
