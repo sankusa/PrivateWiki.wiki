@@ -16,3 +16,6 @@
 #### 円形スキャン
 ![Videotogif](https://user-images.githubusercontent.com/91744435/170969799-0881c3da-37ac-4c2f-828c-21daa69eadb7.gif)
 
+#### 曼荼羅
+![Videotogif](https://user-images.githubusercontent.com/91744435/180642368-3a268c2c-37cd-48e1-872c-922c9a275917.png)
+
